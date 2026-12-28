@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PULSE — Telegram-боты</title>
+<meta name="description" content="Три Telegram-бота PULSE: сохранение удалённых сообщений, автоответчик и автопостинг.">
+<meta property="og:title" content="PULSE — Telegram-боты, которые работают за тебя">
+<meta property="og:image" content="avatar.jpg">
+<link rel="icon" href="avatar.jpg">
+<style>
+:root{--bg:#0b0c10;--card:#15171d;--line:#23262e;--lime:#c6ff2e;--txt:#f2f3f5;--mut:#9aa0ab}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;min-height:100vh;display:flex;justify-content:center;padding:48px 18px}
+main{width:100%;max-width:460px;text-align:center}
+.av{width:96px;height:96px;border-radius:50%;box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--lime)}
+h1{font-size:26px;margin-top:18px;letter-spacing:.5px}
+.sub{color:var(--mut);margin-top:8px;line-height:1.45}
+a.bot{display:flex;align-items:center;gap:14px;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:14px;color:var(--txt);text-decoration:none;transition:.15s}
+a.bot:hover{border-color:var(--lime);transform:translateY(-2px)}
+.ic{flex:none;width:44px;height:44px;border-radius:12px;background:#1f2329;color:var(--lime);display:grid;place-items:center;font-weight:800;font-size:20px}
+.t b{display:block;font-size:17px}
+.t span{color:var(--mut);font-size:14px;line-height:1.35}
+.free{display:inline-block;margin-top:26px;color:var(--lime);font-weight:600;font-size:14px}
+footer{margin-top:34px;color:#5d636d;font-size:13px}
+footer a{color:var(--mut)}
+</style>
+</head>
+<body>
+<main>
+<img class="av" src="avatar.jpg" alt="PULSE">
+<h1>PULSE</h1>
+<p class="sub">Telegram-боты, которые работают за тебя.<br>Строим бизнес с нуля — открыто, каждый день.</p>
+
+<a class="bot" href="https://t.me/pulse_save_bot">
+ <div class="ic">S</div>
+ <div class="t"><b>PULSE Save</b><span>Покажет удалённые и изменённые сообщения — текст, фото, видео и голосовые</span></div>
+</a>
+<a class="bot" href="https://t.me/pulse_autoreply_bot">
+ <div class="ic">A</div>
+ <div class="t"><b>Автоответчик</b><span>Отвечает клиентам твоим текстом, пока ты занят или спишь</span></div>
+</a>
+<a class="bot" href="https://t.me/PostPilot_Pulse_bot">
+ <div class="ic">P</div>
+ <div class="t"><b>PostPilot</b><span>Пишет посты в стиле твоего канала и публикует по расписанию</span></div>
+</a>
+
+<p class="free">Save и Автоответчик — 3 дня бесплатно</p>
+<footer>
+<a href="https://www.youtube.com/@pulse_ecosystem">YouTube</a> ·
+<a href="https://www.instagram.com/pulse_builder">Instagram</a> ·
+<a href="https://x.com/pulse_builder">X</a> ·
+<a href="https://www.threads.com/@pulse.projects">Threads</a>
+</footer>
+</main>
+</body>
+</html>
